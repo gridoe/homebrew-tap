@@ -1,6 +1,6 @@
 cask "refryt" do
-  version "0.4.0"
-  sha256 "75b2ffdd7e68c835733843fe7f3128dae065d17a18116dd676f6f7a80e9ab5d3"
+  version "0.4.1"
+  sha256 "ce9a7199b4d34e30bcda81b7e6e4ee6a8df077b18d7b85d581d79fbc32174273"
 
   url "https://github.com/gridoe/refryt/releases/download/v#{version}/refryt-#{version}-macos-arm64.dmg"
   name "Refryt"
